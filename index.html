@@ -1,0 +1,124 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membrane Bioreactor Design & Modelling (MBR)</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background: #fafafa;
+      color: #111;
+    }
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+    .btn {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    footer {
+      color: #555;
+      text-align: center;
+      padding: 24px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Membrane Bioreactor Design &amp; Modelling</h1>
+    <p>Dynamic modelling, optimisation and conceptual design of an aerobic MBR treating municipal wastewater in Morocco.</p>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <h2>Project Overview</h2>
+      <p>
+        This project develops a year-long dynamic model for an aerobic membrane bioreactor (MBR) to treat
+        150,000 m³/d of municipal wastewater in Morocco, including seasonal COD and flow increases during the
+        olive harvest. The model captures COD, biomass, dissolved oxygen and transmembrane pressure (TMP),
+        and is used to optimise operating conditions, size the membrane area under N−1 operability, and compare
+        10-year costs for different numbers of tanks.
+      </p>
+      <ul>
+        <li><strong>Optimised operation:</strong> HRT = 1.1 d, SRT = 22 d, J* = 28 L m⁻² h⁻¹, u<sub>g</sub> = 0.04 m s⁻¹</li>
+        <li><strong>Performance:</strong> Effluent COD &lt; 100 mg/L; X &lt; 20 g/L; DO &gt; 4 mg/L; TMP &lt; 0.1 bar</li>
+        <li><strong>Design:</strong> 8 tanks, 20,625 m³ each, ≈242,918 m² installed membrane area (~540 modules)</li>
+        <li><strong>Economics:</strong> 10-year total cost minimised at N = 8; CAPEX is the dominant term</li>
+      </ul>
+      <p>
+        <a class="btn" href="Report/MBR_Project_Report.pdf">Download full report (PDF)</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Key Figures</h2>
+      <div class="grid">
+        <div>
+          <img src="Figures/dynamic_profiles_SXOT.png" alt="Dynamic profiles of substrate, biomass, DO and TMP">
+          <p><em>Dynamic behaviour of S, X, O and TMP over one year of operation.</em></p>
+        </div>
+        <div>
+          <img src="Figures/cost_vs_tanks_10year.png" alt="10-year cost vs number of tanks">
+          <p><em>Total 10-year cost as a function of number of membrane tanks.</em></p>
+        </div>
+        <div>
+          <img src="Figures/capex_breakdown_vs_tanks.png" alt="CAPEX breakdown vs number of tanks">
+          <p><em>CAPEX breakdown for membranes, tanks, aeration and waste pumps vs tank number.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>How to Run the MATLAB Model</h2>
+      <ol>
+        <li>Open MATLAB and add the <code>MATLAB/</code> folder to your path.</li>
+        <li>Run <code>MATLAB_FD_W8_loop-3.m</code> (or the corresponding live script).</li>
+        <li>The script simulates 365 days and can export the figures into the <code>Figures/</code> folder.</li>
+      </ol>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Sopna Shanmugathas &middot; University of Bath – CE30240 Advanced Principles of Chemical Engineering
+  </footer>
+</body>
+</html>
